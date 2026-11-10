@@ -13,7 +13,8 @@
     "php": "^8.4",
     "ender/session": "^0.1",
     "ender/http-foundation": "^0.1",
-    "ender/http-kernel": "^0.1"
+    "ender/http-kernel": "^0.1",
+    "galactic-shrine/translation-contracts": "^0.1"
   },
   "autoload": {
     "psr-4": {
